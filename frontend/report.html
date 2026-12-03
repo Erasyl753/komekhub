@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KomekHub - Open Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>KomekHub: Open Report</h1>
+    <a href="index.html">Back to help board</a>
+  </header>
+  <main>
+    <h2>Public summary (no login)</h2>
+    <div class="stats">
+      <div class="stat"><b id="needed">0</b>Needed</div>
+      <div class="stat"><b id="delivered">0</b>Delivered</div>
+      <div class="stat"><b id="missing">0</b>Missing</div>
+    </div>
+    <h2>Delivery progress</h2>
+    <div class="bar"><div id="progress" style="width:0%"></div></div>
+    <p id="summary"></p>
+  </main>
+  <script src="report.js"></script>
+</body>
+</html>
