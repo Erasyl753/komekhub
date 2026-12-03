@@ -1,0 +1,13 @@
+{
+    "name": "komekhub",
+    "version": "0.1.0",
+    "description": "Open-source volunteer and resource coordination tool for emergencies",
+    "main": "backend/server.js",
+    "scripts": {
+      "start": "node backend/server.js"
+    },
+    "license": "MIT",
+    "dependencies": {
+      "express": "^4.21.2"
+    }
+  }
