@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KomekHub - Help Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>KomekHub</h1>
+    <a href="report.html">Open report (public)</a>
+  </header>
+  <main>
+    <h2>Add a request or an offer</h2>
+    <form id="item-form">
+      <select name="type">
+        <option value="request">Request (I need help)</option>
+        <option value="offer">Offer (I can help)</option>
+      </select>
+      <input name="title" placeholder="What? (e.g. Drinking water)" required maxlength="100">
+      <input name="quantity" type="number" min="1" value="1" placeholder="Quantity">
+      <input name="location" placeholder="Where? (e.g. Aktobe, sector 4)" required maxlength="100">
+      <select name="urgency">
+        <option value="normal">Normal</option>
+        <option value="urgent">Urgent</option>
+      </select>
+      <input name="note" placeholder="Note (optional)" maxlength="300">
+      <button type="submit">Add</button>
+    </form>
+
+    <h2>Help board</h2>
+    <div id="board"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
